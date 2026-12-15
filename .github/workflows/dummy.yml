@@ -1,0 +1,33 @@
+
+name: Dummy Workflow
+
+on:
+  push:
+    branches:
+      - main
+      - 'feature/**'
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  dummy-job:
+    name: Dummy Job
+    runs-on: self-hosted
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Print Welcome Message
+        run: echo "Hello! GitHub Actions is working."
+
+      - name: Display Runner Information
+        run: |
+          echo "Running on a self-hosted runner!"
+          echo "Operating System: $RUNNER_OS"
+          echo "Repository: $GITHUB_REPOSITORY"
+
+      - name: Complete Workflow
+        run: echo "Dummy workflow executed successfully!"
