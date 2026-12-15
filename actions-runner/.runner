@@ -1,0 +1,11 @@
+﻿{
+  "agentId": 2,
+  "agentName": "NIKITA",
+  "poolId": 1,
+  "poolName": "Default",
+  "serverUrl": "https://pipelinesghubeus8.actions.githubusercontent.com/K7TzkrVLcti7UJhivgPXVsYceSLg7EyElIQYeMR5iaIzEOAZ1W/",
+  "gitHubUrl": "https://github.com/Nikitaapathak/github-actions-self-hosted-runner",
+  "workFolder": "./run.cmd",
+  "useV2Flow": true,
+  "serverUrlV2": "https://broker.actions.githubusercontent.com/"
+}
